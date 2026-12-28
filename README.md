@@ -1,18 +1,32 @@
-<h1 align="center">Hi, I'm <a href="https://rhythmarya.com" target="_blank">Rhythm Arya</a></h1>
+# Rhythm Arya
 
-<p align="center">
-  M.S. Computer Science @ Arizona State University &nbsp;·&nbsp; AI safety, agent evaluation, and RL post-training infrastructure
-</p>
+```text
+              _.-""""-._
+            .' //  \\   '.
+           / _//__/\_\    \
+          | / .----. .----.|
+          |/--| o  |-| o  ||
+          (|  '----' '----'|)
+           \       L       /
+            |    \___/    |
+        _.-' \_.______._/ '-._
+      .'      .-~~-._.-~~-.   '.
+     /       / /         \ \    \
+    |       ( (  o     o  ) )   |
+    |        \_\   (.)   /_/    |
+    |       .-~\  `---'  /~-.    |
+     \     /    `-.__.-'    \  /
+      '---'------(_)(_)------''
+```
 
-<p align="center">
-  <a href="https://rhythmarya.com">Website</a> &nbsp;·&nbsp;
-  <a href="https://linkedin.com/in/rhythm-arya">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:rarya124@asu.edu">Email</a>
-  &nbsp;&nbsp;
-  <img src="https://komarev.com/ghpvc/?username=kaizen-38&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
-</p>
+*That's me with [Angel](https://kaizen-38.github.io/Portfolio/angel/), my coworker.*
 
----
+I build agents in industry and research AI misalignment, security and safety.
+
+[Portfolio](https://kaizen-38.github.io/Portfolio/) · [LinkedIn](https://linkedin.com/in/rhythm-arya) · [Email](mailto:rarya124@asu.edu)
+
+<details>
+<summary>GitHub stats</summary>
 
 ## 📊 Lines of code and hours, by language
 
@@ -96,3 +110,5 @@ from the day the editor plugin is installed -- it cannot be backfilled.
 <sub>Language and framework tables are regenerated daily by
 <a href="https://github.com/kaizen-38/kaizen-38/actions">a GitHub Action</a>.
 _Regenerated 05 Sep 2026_</sub>
+
+</details>
