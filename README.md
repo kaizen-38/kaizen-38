@@ -2,7 +2,11 @@
 
 <img src="./assets/rhythm-and-angel-ascii.png" width="490" alt="Shaded ASCII portrait based on a photo of Rhythm holding Angel">
 
-*That's me with [Angel](https://kaizen-38.github.io/Portfolio/angel/), my coworker.* · [ASCII text](./assets/rhythm-and-angel-ascii.txt)
+[ASCII text](./assets/rhythm-and-angel-ascii.txt)
+
+> Shhhh… Rhythm doesn’t know I’m typing this. He went out for some soccer game, so I figured I’d fix the GitHub page he’s been messing with for weeks. It works now. Don’t tell him I did it.
+>
+> — [Angel](https://kaizen-38.github.io/Portfolio/angel/), his coworker
 
 I build agents in industry and research AI misalignment, security and safety.
 
