@@ -6,11 +6,11 @@
 
 > Shhhh… Rhythm doesn’t know I’m typing this. He went out for some soccer game, so I figured I’d fix the GitHub page he’s been messing with for weeks. It works now. Don’t tell him I did it.
 >
+> That’s Rhythm holding me in the picture. When he’s at his desk, he builds AI agents for work and researches AI misalignment, security and safety at ASU. I usually keep him company. If you want to see what he’s been up to, I left [his portfolio](https://kaizen-38.github.io/Portfolio/) right here.
+>
 > — [Angel](https://kaizen-38.github.io/Portfolio/angel/), his coworker
 
-I build agents in industry and research AI misalignment, security and safety.
-
-[Portfolio](https://kaizen-38.github.io/Portfolio/) · [LinkedIn](https://linkedin.com/in/rhythm-arya) · [Email](mailto:rarya124@asu.edu)
+[LinkedIn](https://linkedin.com/in/rhythm-arya) · [Email](mailto:rarya124@asu.edu)
 
 <details>
 <summary>GitHub stats</summary>
