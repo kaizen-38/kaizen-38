@@ -1,6 +1,9 @@
 # Rhythm Arya
 
-<img src="./assets/rhythm-and-angel-ascii.png" width="490" alt="Shaded ASCII portrait based on a photo of Rhythm holding Angel">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/rhythm-and-angel-ascii-dark.png">
+  <img src="./assets/rhythm-and-angel-ascii-light.png" width="490" alt="Shaded ASCII portrait based on a photo of Rhythm holding Angel">
+</picture>
 
 > Shhhh… Rhythm went to play soccer, so I fixed his GitHub. Don’t tell him. [His portfolio](https://kaizen-38.github.io/Portfolio/) is right here.
 >
