@@ -2,13 +2,9 @@
 
 <img src="./assets/rhythm-and-angel-ascii.png" width="490" alt="Shaded ASCII portrait based on a photo of Rhythm holding Angel">
 
-[ASCII text](./assets/rhythm-and-angel-ascii.txt)
-
-> Shhhh… Rhythm doesn’t know I’m typing this. He went out for some soccer game, so I figured I’d fix the GitHub page he’s been messing with for weeks. It works now. Don’t tell him I did it.
+> Shhhh… Rhythm went to play soccer, so I fixed his GitHub. Don’t tell him. [His portfolio](https://kaizen-38.github.io/Portfolio/) is right here.
 >
-> That’s Rhythm holding me in the picture. When he’s at his desk, he builds AI agents for work and researches AI misalignment, security and safety at ASU. I usually keep him company. If you want to see what he’s been up to, I left [his portfolio](https://kaizen-38.github.io/Portfolio/) right here.
->
-> — [Angel](https://kaizen-38.github.io/Portfolio/angel/), his coworker
+> — [Angel](https://kaizen-38.github.io/Portfolio/angel/)
 
 [LinkedIn](https://linkedin.com/in/rhythm-arya) · [Email](mailto:rarya124@asu.edu)
 
