@@ -1,25 +1,8 @@
 # Rhythm Arya
 
-```text
-              _.-""""-._
-            .' //  \\   '.
-           / _//__/\_\    \
-          | / .----. .----.|
-          |/--| o  |-| o  ||
-          (|  '----' '----'|)
-           \       L       /
-            |    \___/    |
-        _.-' \_.______._/ '-._
-      .'      .-~~-._.-~~-.   '.
-     /       / /         \ \    \
-    |       ( (  o     o  ) )   |
-    |        \_\   (.)   /_/    |
-    |       .-~\  `---'  /~-.    |
-     \     /    `-.__.-'    \  /
-      '---'------(_)(_)------''
-```
+<img src="./assets/rhythm-and-angel-ascii.png" width="490" alt="Shaded ASCII portrait based on a photo of Rhythm holding Angel">
 
-*That's me with [Angel](https://kaizen-38.github.io/Portfolio/angel/), my coworker.*
+*That's me with [Angel](https://kaizen-38.github.io/Portfolio/angel/), my coworker.* · [ASCII text](./assets/rhythm-and-angel-ascii.txt)
 
 I build agents in industry and research AI misalignment, security and safety.
 
